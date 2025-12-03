@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Login — Fitness Gym</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="login-container">
+    <div class="login-box">
+      <h2>Staff / Admin Login</h2>
+
+      <!-- Note: form is static for prototype; action redirects to dashboard for demo -->
+      <form action="index.html" method="get" style="margin-top:18px;">
+        <div class="form-row">
+          <div class="form-field">
+            <label>Email address</label>
+            <input type="email" placeholder="staff@fitnessgym.local" required>
+            <div class="small">Use staff or trainer account to access dashboard</div>
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-field">
+            <label>Password</label>
+            <input type="password" placeholder="••••••••" required>
+            <div class="small">Password is not validated in prototype — </div>
+          </div>
+        </div>
+
+        <div style="display:flex; gap:12px; align-items:center; margin-top:12px;">
+          <button class="btn login-btn" type="submit">Login</button>
+          <a href="landing.html" class="btn secondary" style="padding:10px 12px;">Back to Landing</a>
+        </div>
+
+        <div class="small" style="margin-top:16px; text-align:center;">
+          Forgot password? Contact IT or <a href="mailto:it@fitnessgym.local" class="primary">it@fitnessgym.local</a>
+        </div>
+      </form>
+
+      <div style="margin-top:20px; text-align:center;" class="small">
+        New to the gym? <a href="members.html" class="primary">Register as member</a> — corporate accounts supported.
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

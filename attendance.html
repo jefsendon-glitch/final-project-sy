@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Attendance — Gym</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <div class="side-logo"><div class="mark">GY</div><div class="title">Fitness Gym</div></div>
+    <div class="side-nav">
+      <a href="index.html" class="side-link">Dashboard</a>
+      <a href="members.html" class="side-link">Members</a>
+      <a href="trainers.html" class="side-link">Trainers</a>
+      <a href="attendance.html" class="side-link active">Attendance</a>
+      <a href="reports.html" class="side-link">Reports</a>
+    </div>
+    <a href="login.html" class="side-link logout">Logout</a>
+  </div>
+
+  <div class="main container">
+    <div class="page-title">Attendance Tracking</div>
+    <div class="page-sub">Real-time check-in validation, logs, and daily summary</div>
+
+    <div class="grid-2 mt-16">
+      <div class="card">
+        <h3>Member Check-In</h3>
+        <form>
+          <div class="form-row">
+            <div class="form-field"><label>Membership ID or Barcode</label><input type="text" placeholder="e.g. M-001 or scan barcode"></div>
+            <div style="flex:0 0 150px; display:flex; align-items:flex-end;">
+              <button class="btn" type="button" style="width:100%;">Check In</button>
+            </div>
+          </div>
+
+          <div style="margin-top:12px; color:#bcd7f5;">
+            <div><strong>Status:</strong> <span class="badge active">Active</span></div>
+            <div style="margin-top:6px;"><strong>Validity:</strong> 2026-03-14</div>
+            <div style="margin-top:6px;"><strong>Last Visit:</strong> 2025-11-25 07:15</div>
+          </div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>Daily Attendance Log</h3>
+        <table class="table">
+          <thead><tr><th>MemberID</th><th>Name</th><th>Time-In</th><th>Trainer</th><th>Session</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td>M-001</td><td>Anna Cruz</td><td>09:58 AM</td><td>Mark D.</td><td>1-on-1</td><td>—</td></tr>
+            <tr><td>M-010</td><td>Ken Lopez</td><td>10:02 AM</td><td>Lina P.</td><td>Group</td><td>Late</td></tr>
+            <tr><td>M-015</td><td>Rico Tan</td><td>10:20 AM</td><td>Rafe T.</td><td>Gym Floor</td><td>Guest</td></tr>
+            <tr><td>M-020</td><td>Sarah Lee</td><td>10:35 AM</td><td>—</td><td>Solo</td><td>—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card mt-16">
+      <h3>Attendance Summary (Today)</h3>
+      <div style="display:flex; gap:16px; align-items:center; flex-wrap:wrap;">
+        <div style="flex:1;">
+          <h3 style="font-size:24px;">128</h3>
+          <p class="small">Total check-ins today</p>
+        </div>
+        <div style="flex:1;">
+          <h3 style="font-size:24px;">6</h3>
+          <p class="small">Trainers on duty</p>
+        </div>
+        <div style="flex:1;">
+          <h3 style="font-size:24px;">4</h3>
+          <p class="small">Guests</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer mt-16">
+      <div class="small">Attendance logs can be exported for compliance reporting and payroll.</div>
+    </div>
+  </div>
+
+</body>
+</html>

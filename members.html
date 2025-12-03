@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Members — Gym</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <div class="side-logo"><div class="mark">GY</div><div class="title">Fitness Gym</div></div>
+    <div class="side-nav">
+      <a href="index.html" class="side-link">Dashboard</a>
+      <a href="members.html" class="side-link active">Members</a>
+      <a href="trainers.html" class="side-link">Trainers</a>
+      <a href="attendance.html" class="side-link">Attendance</a>
+      <a href="reports.html" class="side-link">Reports</a>
+    </div>
+    <a href="login.html" class="side-link logout">Logout</a>
+  </div>
+
+  <div class="main container">
+    <div class="header-row">
+      <div>
+        <div class="page-title">Member Management</div>
+        <div class="page-sub">Register new members, manage subscriptions and corporate accounts</div>
+      </div>
+
+      <div class="top-controls">
+        <div class="search"><span>🔍</span><input type="text" placeholder="Search members by name, ID, plan..." style="background:transparent; border:none; color:#cfe9ff; outline:none;"></div>
+        <a href="member-profile.html" class="btn">View Member</a>
+        <a href="receipt.html" class="btn secondary">Sample Receipt</a>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <!-- Registration form -->
+      <div class="card">
+        <h3>Register Member</h3>
+        <form>
+
+          <div class="form-row">
+            <div class="form-field"><label>Title</label>
+              <select><option>Mr</option><option>Ms</option><option>Mrs</option><option>Dr</option></select>
+            </div>
+            <div class="form-field"><label>Full Name</label><input type="text" placeholder="First Middle Last"></div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field"><label>Contact Number</label><input type="text" placeholder="0917xxxxxxx"></div>
+            <div class="form-field"><label>Email</label><input type="email" placeholder="name@example.com"></div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field"><label>Date of Birth</label><input type="date"></div>
+            <div class="form-field"><label>Gender</label><select><option>Male</option><option>Female</option><option>Other</option></select></div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field"><label>Address</label><input type="text" placeholder="House/Street/City"></div>
+            <div class="form-field"><label>Emergency Contact</label><input type="text" placeholder="Name / Contact"></div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field"><label>Membership Plan</label>
+              <select><option>Basic — ₱800/mo</option><option>Standard — ₱1200/mo</option><option>Premium — ₱1500/mo</option><option>Corporate — Custom</option></select>
+            </div>
+            <div class="form-field"><label>Corporate Account (optional)</label><input type="text" placeholder="Company Name"></div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field"><label>Start Date</label><input type="date"></div>
+            <div class="form-field"><label>End Date</label><input type="date"></div>
+          </div>
+
+          <div style="display:flex; gap:12px; margin-top:10px;">
+            <button class="btn" type="button">Register Member</button>
+            <button class="btn secondary" type="button">Reset</button>
+          </div>
+
+        </form>
+      </div>
+
+      <!-- Member list -->
+      <div class="card">
+        <h3>Member List</h3>
+
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:12px;">
+          <div class="small">Showing 1 - 10 of 1246 members</div>
+          <div style="display:flex; gap:8px;">
+            <button class="btn secondary">Export CSV</button>
+            <button class="btn secondary">Import</button>
+          </div>
+        </div>
+
+        <table class="table" style="margin-top:12px;">
+          <thead><tr><th>MemberID</th><th>Name</th><th>Plan</th><th>Status</th><th>Expires</th><th>Actions</th></tr></thead>
+          <tbody>
+            <tr>
+              <td>M-001</td>
+              <td><a href="member-profile.html" class="primary">Anna Cruz</a></td>
+              <td>Premium</td>
+              <td><span class="badge active">Active</span></td>
+              <td>2026-03-14</td>
+              <td>
+                <a href="member-profile.html" class="action">View</a> |
+                <a href="#" class="action">Edit</a> |
+                <a href="#" class="action">Renew</a>
+              </td>
+            </tr>
+
+            <tr>
+              <td>M-002</td>
+              <td>Joey Ray</td>
+              <td>Standard</td>
+              <td><span class="badge expiring">Expiring</span></td>
+              <td>2025-12-02</td>
+              <td><a href="#" class="action">View</a> | <a href="#" class="action">Notify</a></td>
+            </tr>
+
+            <tr>
+              <td>M-003</td>
+              <td>Jerald Macalalag</td>
+              <td>Basic</td>
+              <td><span class="badge active">Active</span></td>
+              <td>2026-05-20</td>
+              <td><a href="#" class="action">View</a> | <a href="#" class="action">Cancel</a></td>
+            </tr>
+
+            <!-- more sample rows to illustrate table length -->
+            <tr><td>M-004</td><td>Ken Lopez</td><td>Premium</td><td><span class="badge active">Active</span></td><td>2026-01-05</td><td><a href="#" class="action">View</a></td></tr>
+            <tr><td>M-005</td><td>Rosa Lim</td><td>Standard</td><td><span class="badge inactive">Inactive</span></td><td>—</td><td><a href="#" class="action">Reactivate</a></td></tr>
+          </tbody>
+        </table>
+
+      </div>
+    </div>
+
+    <div class="footer">
+      <div class="small">Tip: Use the Export CSV to share member lists with Finance and HR.</div>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dashboard — Gym System</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <div class="sidebar">
+    <div class="side-logo">
+      <div class="mark">GY</div>
+      <div class="title">Fitness Gym</div>
+    </div>
+
+    <div class="side-nav">
+      <a href="index.html" class="side-link active"><span class="icon">🏠</span> Dashboard</a>
+      <a href="members.html" class="side-link"><span class="icon">👥</span> Members</a>
+      <a href="trainers.html" class="side-link"><span class="icon">🏋️‍♂️</span> Trainers</a>
+      <a href="attendance.html" class="side-link"><span class="icon">🕒</span> Attendance</a>
+      <a href="reports.html" class="side-link"><span class="icon">📊</span> Reports</a>
+    </div>
+
+    <a href="login.html" class="side-link logout">Logout</a>
+  </div>
+
+  <!-- Main -->
+  <div class="main container">
+    <div class="header-row">
+      <div>
+        <div class="page-title">Dashboard</div>
+        <div class="page-sub">Overview of subscriptions, schedules, and attendance</div>
+      </div>
+
+      <div class="top-controls">
+        <div class="search">
+          <span>🔍</span>
+          <input type="text" placeholder="Search members, sessions, trainers..." style="background:transparent; border:none; color:#cfe9ff; outline:none;">
+        </div>
+
+        <button class="btn">New Registration</button>
+      </div>
+    </div>
+
+    <!-- KPI cards -->
+    <div class="grid-3">
+      <div class="card neon-card">
+        <h3>Active Members</h3>
+        <div class="big-number">1,246</div>
+        <p class="small mt-8">Total active subscriptions</p>
+      </div>
+
+      <div class="card neon-card">
+        <h3>Today's Check-ins</h3>
+        <div class="big-number">128</div>
+        <p class="small mt-8">Members checked-in today</p>
+      </div>
+
+      <div class="card neon-card">
+        <h3>Trainers On Duty</h3>
+        <div class="big-number">6</div>
+        <p class="small mt-8">Available trainers this shift</p>
+      </div>
+    </div>
+
+    <!-- Sessions and alerts -->
+    <div class="grid-2 mt-16">
+      <div class="card">
+        <h3>Upcoming Sessions (Next 3 Hours)</h3>
+        <table class="table">
+          <thead><tr><th>Session</th><th>Member</th><th>Trainer</th><th>Time</th></tr></thead>
+          <tbody>
+            <tr><td>S-1023</td><td><a href="member-profile.html" class="primary">Anna Cruz</a></td><td><a href="trainer-profile.html" class="primary">Mark D.</a></td><td>10:00 AM</td></tr>
+            <tr><td>S-1024</td><td>Joey Ray</td><td>Lina P.</td><td>10:30 AM</td></tr>
+            <tr><td>S-1025</td><td>May Santos</td><td>Rafe T.</td><td>11:00 AM</td></tr>
+            <tr><td>S-1026</td><td>Ken Lopez</td><td>Mark D.</td><td>11:30 AM</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h3>Alerts & Notifications</h3>
+        <p class="small" style="margin-bottom:8px;"><span class="badge expiring">Expiring</span> — 32 memberships expiring in 7 days</p>
+        <p class="small" style="margin-bottom:8px;"><span class="badge inactive">Overdue</span> — 5 pending payments</p>
+        <p class="small" style="margin-bottom:8px;"><span class="badge active">New</span> — 12 new registrations today</p>
+
+        <div style="margin-top:14px;">
+          <h3 style="font-size:14px; color:#cfe9ff; margin-bottom:8px;">Latest System Notes</h3>
+          <ul style="color:#a6b7ce; font-size:13px;">
+            <li>Payroll extraction scheduled for Nov 30, 2025.</li>
+            <li>Attendance sensor firmware updated on Nov 10, 2025.</li>
+            <li>Corporate client onboarding completed for Acme Co.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap;">
+        <div class="small">© 2025 Fitness Gym — Enterprise Prototype. Built for IS 317 midterm project.</div>
+        <div class="small">Vision: Inspire & empower — Mission: Personalized fitness solutions</div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,226 @@
+/* ===================================================================
+   styles.css — Enhanced unified stylesheet for Gym Prototype
+   Applies to all pages, includes responsive sidebar, landing, login,
+   dashboard, forms, tables, profiles, receipt print styles, and more.
+   =================================================================== */
+
+/* ------------------------------
+   Reset & Base
+   ------------------------------ */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; }
+body {
+  font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg, #08101b 0%, #0f172a 100%);
+  color: #e6eef8;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height: 1.45;
+}
+
+/* Generic helpers */
+.container { max-width: 1200px; margin: 0 auto; padding: 24px; }
+.small { font-size: 13px; color: #a6b7ce; }
+
+/* Links */
+a { color: inherit; text-decoration: none; }
+a.primary { color: #c7e7ff; }
+
+/* ------------------------------
+   SIDEBAR
+   ------------------------------ */
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 260px;
+  background: linear-gradient(180deg,#0f172a,#111827);
+  border-right: 1px solid rgba(255,255,255,0.03);
+  padding: 28px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  z-index: 110;
+}
+
+/* Logo */
+.side-logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.side-logo .mark {
+  width: 48px; height: 48px; border-radius: 10px;
+  background: linear-gradient(135deg,#2563eb,#1d4ed8);
+  display: grid; place-items: center; color: white; font-weight: 900;
+  box-shadow: 0 6px 20px rgba(37,99,235,0.15);
+}
+.side-logo .title { font-weight: 800; color: #cfe9ff; font-size: 18px; }
+
+/* Links */
+.side-nav { display:flex; flex-direction:column; gap:8px; margin-top: 12px; }
+.side-link {
+  display:flex; align-items:center; gap:12px; padding:10px 12px; border-radius:10px;
+  color:#bcd7f5; font-weight:600; transition: all .18s ease;
+}
+.side-link .icon { width:28px; height:28px; display:grid; place-items:center; border-radius:8px; background: rgba(255,255,255,0.02); }
+.side-link:hover, .side-link.active { background:linear-gradient(90deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01)); color:#fff; transform: translateX(4px); }
+
+/* Logout link pinned bottom */
+.side-link.logout { margin-top: auto; background: #ef4444; color: white; justify-content:center; font-weight:800; }
+
+/* ------------------------------
+   MAIN CONTENT AREA
+   ------------------------------ */
+.main { margin-left: 260px; padding: 32px; min-height: 100vh; }
+.header-row { display:flex; justify-content:space-between; align-items:center; gap:12px; margin-bottom:18px; flex-wrap:wrap; }
+.page-title { font-size: 28px; font-weight:900; color:#e6f0fb; }
+.page-sub { color:#9fb1c9; font-size:14px; }
+
+/* Top controls */
+.top-controls { display:flex; gap:12px; align-items:center; }
+.search {
+  background: #0b1220; border: 1px solid rgba(255,255,255,0.03); padding:8px 12px; border-radius:12px; color:#cfe9ff;
+  display:flex; gap:8px; align-items:center;
+}
+.kpi { display:flex; gap:12px; flex-wrap:wrap; }
+
+/* ------------------------------
+   CARDS & GRID
+   ------------------------------ */
+.grid-3 { display:grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.grid-2 { display:grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+
+.card {
+  background: linear-gradient(180deg,#0f172a,#111827);
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(2,6,23,0.5);
+  border: 1px solid rgba(255,255,255,0.02);
+}
+.neon-card { border-left: 4px solid #38bdf8; }
+
+/* Card headers */
+.card h3 { font-size:16px; margin-bottom:12px; color:#cfe9ff; font-weight:800; }
+.card p { color:#9fb1c9; font-size:13px; }
+
+/* KPI number */
+.big-number { font-size:36px; font-weight:900; color:#38bdf8; margin-top:6px; }
+
+/* ------------------------------
+   FORMS
+   ------------------------------ */
+.form-row { display:flex; gap:14px; margin-bottom:14px; flex-wrap:wrap; align-items:stretch; }
+.form-field { flex:1; display:flex; flex-direction:column; gap:8px; min-width:120px; }
+label { color:#9fb1c9; font-weight:700; font-size:13px; }
+input, select, textarea {
+  background: #0b1220; color:#e6eef8; border:1px solid rgba(255,255,255,0.03);
+  padding: 10px 12px; border-radius:10px; outline:none;
+}
+textarea { min-height:100px; resize:vertical; }
+
+/* Buttons */
+.btn {
+  background: linear-gradient(135deg,#2563eb,#1d4ed8);
+  color: white; padding:10px 14px; border-radius:10px; font-weight:800; border:none; cursor:pointer;
+  transition: transform .12s ease;
+}
+.btn.secondary { background: transparent; border: 1px solid rgba(255,255,255,0.04); color:#cfe9ff; }
+
+/* ------------------------------
+   TABLES
+   ------------------------------ */
+.table { width:100%; border-collapse: collapse; margin-top:10px; }
+.table th, .table td { padding:12px 10px; text-align:left; border-bottom:1px solid rgba(255,255,255,0.03); font-size:14px; color:#dbeafe; }
+.table th { color:#9fd1ff; font-weight:800; background: rgba(255,255,255,0.01); }
+.table tbody tr:hover { background: linear-gradient(90deg, rgba(56,189,248,0.02), rgba(29,78,216,0.02)); }
+
+/* Action tiny buttons in tables */
+.action { padding:6px 8px; border-radius:8px; font-weight:800; font-size:13px; }
+
+/* ------------------------------
+   BADGES & STATUS
+   ------------------------------ */
+.badge { padding:6px 12px; border-radius:999px; font-weight:800; font-size:12px; display:inline-block; }
+.badge.active { background: rgba(34,197,94,0.12); color:#22c55e; }
+.badge.expiring { background: rgba(250,204,21,0.12); color:#facc15; }
+.badge.inactive { background: rgba(239,68,68,0.08); color:#ef4444; }
+
+/* ------------------------------
+   PROFILE CARD
+   ------------------------------ */
+.profile-card { display:flex; gap:20px; align-items:center; }
+.profile-img { width:140px; height:140px; border-radius:999px; border: 4px solid rgba(56,189,248,0.12); object-fit:cover; }
+.profile-info-grid { display:grid; grid-template-columns: repeat(2, 1fr); gap:12px; margin-top:12px; }
+
+/* ------------------------------
+   LANDING HERO
+   ------------------------------ */
+.landing-hero {
+  min-height: 100vh; display:flex; align-items:center; justify-content:center; position:relative; overflow:hidden;
+  background: url('https://images.unsplash.com/photo-1546484959-f8b9b7ee5a27?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+}
+.hero-overlay { position:absolute; inset:0; background: linear-gradient(180deg, rgba(2,6,23,0.6), rgba(2,6,23,0.6)); }
+.hero-content { position:relative; text-align:center; color:#e6f6ff; padding:28px 20px; max-width:900px; }
+.hero-content h1 { font-size:48px; font-weight:900; color:#c7f3ff; margin-bottom:12px; letter-spacing:1px; }
+.hero-content p { font-size:18px; color:#cfe9ff; margin-bottom:18px; }
+.hero-btn {
+  display:inline-block; padding:14px 20px; border-radius:12px; background: linear-gradient(90deg,#38bdf8,#2563eb);
+  color:#06203a; font-weight:900; box-shadow: 0 10px 30px rgba(37,99,235,0.14);
+}
+
+/* ------------------------------
+   LOGIN BOX
+   ------------------------------ */
+.login-container { min-height:100vh; display:flex; align-items:center; justify-content:center; padding:30px; }
+.login-box { width:100%; max-width:460px; background: linear-gradient(180deg,#0f172a,#111827); border-radius:14px; padding:28px; box-shadow:0 14px 40px rgba(2,6,23,0.6); border:1px solid rgba(255,255,255,0.02); }
+.login-box h2 { text-align:center; font-weight:900; color:#e6f6ff; margin-bottom:16px; }
+.login-box .small { text-align:center; margin-top:12px; }
+
+/* ------------------------------
+   RECEIPT / PRINT
+   ------------------------------ */
+.receipt-body { background: #ffffff; color:#0b1220; padding: 60px; min-height:100vh; }
+.receipt {
+  width:640px; margin: 0 auto; background:white; padding:28px; border-radius:8px; box-shadow: 0 8px 30px rgba(2,6,23,0.08);
+  border: 1px solid rgba(0,0,0,0.06);
+}
+.receipt h2 { margin-bottom:8px; color:#06203a; }
+@media print {
+  body * { visibility: hidden; }
+  .receipt, .receipt * { visibility: visible; }
+  .receipt { position: absolute; left: 0; top: 0; width:100%; }
+}
+
+/* ------------------------------
+   FOOTER
+   ------------------------------ */
+.footer {
+  margin-top: 28px; padding: 18px 24px; background: linear-gradient(180deg,#0b1220,#0f172a); border-radius:10px; color:#9fb1c9;
+}
+
+/* ------------------------------
+   RESPONSIVE
+   ------------------------------ */
+@media (max-width: 1100px) {
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .main { margin-left: 220px; padding:20px; }
+  .sidebar { width:220px; }
+}
+
+@media (max-width: 780px) {
+  .sidebar { position: relative; width: 100%; height: auto; padding:16px; display:flex; flex-direction:row; gap:12px; align-items:center; }
+  .side-nav { flex-direction:row; overflow:auto; gap:8px; }
+  .main { margin-left: 0; padding: 16px; }
+  .grid-2, .grid-3 { grid-template-columns: 1fr; }
+  .profile-card { flex-direction:column; align-items:flex-start; }
+}
+
+/* ------------------------------
+   Small utilities
+   ------------------------------ */
+.mt-8 { margin-top:8px; }
+.mt-16 { margin-top:16px; }
+.hidden { display:none !important; }
+.center { text-align:center; }

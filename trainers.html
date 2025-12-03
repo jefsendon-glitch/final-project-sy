@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Trainers — Gym</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <div class="side-logo"><div class="mark">GY</div><div class="title">Fitness Gym</div></div>
+    <div class="side-nav">
+      <a href="index.html" class="side-link">Dashboard</a>
+      <a href="members.html" class="side-link">Members</a>
+      <a href="trainers.html" class="side-link active">Trainers</a>
+      <a href="attendance.html" class="side-link">Attendance</a>
+      <a href="reports.html" class="side-link">Reports</a>
+    </div>
+    <a href="login.html" class="side-link logout">Logout</a>
+  </div>
+
+  <div class="main container">
+    <div class="page-title">Trainer Scheduling</div>
+    <div class="page-sub">Manage trainer availability, sessions, and utilization</div>
+
+    <div class="grid-3 mt-16">
+      <div class="card">
+        <h3>Trainer: Mark Dela</h3>
+        <div style="display:flex; gap:12px; align-items:center;">
+          <div class="profile-img" style="width:72px; height:72px; border-radius:12px;">MD</div>
+          <div>
+            <div style="font-weight:900;">Mark Dela</div>
+            <div class="small">Strength Coach • NASM</div>
+            <div style="margin-top:8px;"><span class="badge active">Available</span></div>
+          </div>
+        </div>
+
+        <div style="margin-top:12px;">
+          <p class="small">Next available slot: <strong>Nov 27, 2025 — 10:00 AM</strong></p>
+          <p class="small">Total sessions this month: <strong>124</strong></p>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Session Booking</h3>
+        <form>
+          <div class="form-row">
+            <div class="form-field"><label>Member</label><select><option>Anna Cruz</option><option>Joey Ray</option></select></div>
+            <div class="form-field"><label>Trainer</label><select><option>Mark D.</option><option>Lina P.</option></select></div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field"><label>Session Type</label><select><option>1-on-1</option><option>Group Class</option><option>Virtual</option></select></div>
+            <div class="form-field"><label>Date</label><input type="date"></div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field"><label>Time</label><input type="time"></div>
+            <div class="form-field"><label>Notes</label><input type="text" placeholder="Optional notes for trainer"></div>
+          </div>
+
+          <div style="margin-top:10px;">
+            <button class="btn" type="button">Confirm Booking</button>
+            <button class="btn secondary" type="button">Reset</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="card">
+        <h3>Trainer Schedule (Upcoming)</h3>
+        <table class="table">
+          <thead><tr><th>SessionID</th><th>Member</th><th>Date</th><th>Time</th><th>Status</th></tr></thead>
+          <tbody>
+            <tr><td>S-1023</td><td>Anna Cruz</td><td>2025-11-27</td><td>10:00 AM</td><td><span class="badge active">Confirmed</span></td></tr>
+            <tr><td>S-1024</td><td>Joey Ray</td><td>2025-11-27</td><td>10:30 AM</td><td><span class="badge expiring">Pending</span></td></tr>
+            <tr><td>S-1025</td><td>May Santos</td><td>2025-11-27</td><td>11:00 AM</td><td><span class="badge active">Confirmed</span></td></tr>
+            <tr><td>S-1030</td><td>Ken Lopez</td><td>2025-11-27</td><td>02:00 PM</td><td><span class="badge active">Confirmed</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card mt-16">
+      <h3>Trainer Utilization Summary</h3>
+      <p class="small">Use this data to calculate payroll and resource allocation.</p>
+      <table class="table mt-8">
+        <thead><tr><th>Trainer</th><th>Sessions</th><th>Avg Rating</th></tr></thead>
+        <tbody>
+          <tr><td>Mark D.</td><td>124</td><td>4.8</td></tr>
+          <tr><td>Lina P.</td><td>98</td><td>4.6</td></tr>
+          <tr><td>Rafe T.</td><td>82</td><td>4.7</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+</body>
+</html>

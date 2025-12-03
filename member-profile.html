@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Member Profile — Anna Cruz</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <div class="side-logo"><div class="mark">GY</div><div class="title">Fitness Gym</div></div>
+    <div class="side-nav">
+      <a href="index.html" class="side-link">Dashboard</a>
+      <a href="members.html" class="side-link active">Members</a>
+      <a href="trainers.html" class="side-link">Trainers</a>
+      <a href="attendance.html" class="side-link">Attendance</a>
+      <a href="reports.html" class="side-link">Reports</a>
+    </div>
+    <a href="login.html" class="side-link logout">Logout</a>
+  </div>
+
+  <div class="main container">
+    <div class="page-title">Member Profile</div>
+    <div class="page-sub">Detailed information, payment history, and attendance</div>
+
+    <div class="card profile-card mt-16">
+      <img src="https://via.placeholder.com/140" class="profile-img" alt="Anna Cruz">
+      <div style="flex:1;">
+        <h2 style="margin-bottom:6px;">Anna Cruz</h2>
+        <div class="small">Premium Member • Joined: 2024-06-05</div>
+
+        <div class="profile-info-grid mt-16">
+          <div><strong>Member ID:</strong> M-001</div>
+          <div><strong>Status:</strong> <span class="badge active">Active</span></div>
+          <div><strong>Plan:</strong> Premium</div>
+          <div><strong>Expires:</strong> 2026-03-14</div>
+          <div><strong>Phone:</strong> 0917-123-4567</div>
+          <div><strong>Email:</strong> anna.cruz@example.com</div>
+        </div>
+
+        <div style="margin-top:18px; display:flex; gap:12px;">
+          <a href="receipt.html" class="btn">View Latest Receipt</a>
+          <a href="members.html" class="btn secondary">Back to Members</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-2 mt-16">
+      <div class="card">
+        <h3>Payment History</h3>
+        <table class="table">
+          <thead><tr><th>Date</th><th>Plan</th><th>Amount</th><th>Receipt</th></tr></thead>
+          <tbody>
+            <tr><td>2025-10-01</td><td>Premium</td><td>₱1,500</td><td><a href="receipt.html" class="primary">R-20251001</a></td></tr>
+            <tr><td>2025-07-01</td><td>Premium</td><td>₱1,500</td><td><a href="#" class="primary">R-20250701</a></td></tr>
+            <tr><td>2025-04-01</td><td>Premium</td><td>₱1,500</td><td><a href="#" class="primary">R-20250401</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card">
+        <h3>Attendance Snapshot</h3>
+        <p class="small">Month-to-date attendance: <strong>12 visits</strong></p>
+        <table class="table">
+          <thead><tr><th>Date</th><th>Time-In</th><th>Session</th></tr></thead>
+          <tbody>
+            <tr><td>2025-11-25</td><td>07:15 AM</td><td>Group Class</td></tr>
+            <tr><td>2025-11-22</td><td>06:45 AM</td><td>1-on-1</td></tr>
+            <tr><td>2025-11-19</td><td>05:50 PM</td><td>Gym Floor</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="footer mt-16">
+      <div class="small">Use the "View Latest Receipt" to provide proof of payment for facility access.</div>
+    </div>
+
+  </div>
+</body>
+</html>

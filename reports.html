@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reports — Gym</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <div class="side-logo"><div class="mark">GY</div><div class="title">Fitness Gym</div></div>
+    <div class="side-nav">
+      <a href="index.html" class="side-link">Dashboard</a>
+      <a href="members.html" class="side-link">Members</a>
+      <a href="trainers.html" class="side-link">Trainers</a>
+      <a href="attendance.html" class="side-link">Attendance</a>
+      <a href="reports.html" class="side-link active">Reports</a>
+    </div>
+    <a href="login.html" class="side-link logout">Logout</a>
+  </div>
+
+  <div class="main container">
+    <div class="page-title">Reports & Analytics</div>
+    <div class="page-sub">Attendance, trainer utilization, payroll, and finance summaries</div>
+
+    <div class="grid-3 mt-16">
+      <div class="card neon-card">
+        <h3>Total Attendance (Monthly)</h3>
+        <div class="big-number">5,420</div>
+        <p class="small">Members attended this month</p>
+      </div>
+
+      <div class="card">
+        <h3>Most Active Hours</h3>
+        <ul class="small" style="margin-top:10px; color:#cfe9ff;">
+          <li>6:00 - 8:00 AM — Peak</li>
+          <li>5:00 - 7:00 PM — Evening Rush</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Top Trainers (This Month)</h3>
+        <table class="table">
+          <thead><tr><th>Trainer</th><th>Sessions</th><th>Avg Rating</th></tr></thead>
+          <tbody>
+            <tr><td>Mark D.</td><td>124</td><td>4.8</td></tr>
+            <tr><td>Lina P.</td><td>98</td><td>4.6</td></tr>
+            <tr><td>Rafe T.</td><td>82</td><td>4.7</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card mt-16">
+      <h3>Payroll Snapshot</h3>
+      <p class="small">Estimated payroll based on completed sessions and rates</p>
+      <table class="table mt-8">
+        <thead><tr><th>Trainer</th><th>Sessions</th><th>Rate</th><th>Estimated Pay</th></tr></thead>
+        <tbody>
+          <tr><td>Mark D.</td><td>124</td><td>₱250</td><td>₱31,000</td></tr>
+          <tr><td>Lina P.</td><td>98</td><td>₱250</td><td>₱24,500</td></tr>
+        </tbody>
+      </table>
+
+      <div style="margin-top:12px; display:flex; gap:10px;">
+        <button class="btn">Export Payroll CSV</button>
+        <button class="btn secondary">Export Attendance</button>
+      </div>
+    </div>
+
+    <div class="footer mt-16">
+      <div class="small">Reports provide compliance-ready outputs for management and regulatory authorities.</div>
+    </div>
+  </div>
+</body>
+</html>

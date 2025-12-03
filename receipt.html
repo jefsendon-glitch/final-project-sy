@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Receipt — Gym</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="receipt-body">
+
+  <div class="receipt">
+    <h2>Fitness Gym — Payment Receipt</h2>
+    <p class="small">Receipt #: <strong>R-20251126-001</strong></p>
+    <p class="small">Date: <strong>Nov 26, 2025</strong></p>
+
+    <hr style="margin:12px 0; border:none; border-top:1px solid rgba(0,0,0,0.1);">
+
+    <div style="display:flex; justify-content:space-between; gap:12px;">
+      <div style="flex:1;">
+        <h3 style="margin-bottom:6px;">Billed To</h3>
+        <p style="margin-bottom:4px;"><strong>Anna Cruz</strong></p>
+        <p class="small">M-001 • anna.cruz@example.com</p>
+      </div>
+
+      <div style="flex:1;">
+        <h3 style="margin-bottom:6px;">Payment Details</h3>
+        <p class="small">Plan: Premium</p>
+        <p class="small">Method: Card</p>
+        <p class="small">Transaction ID: TX-789654</p>
+      </div>
+    </div>
+
+    <table style="width:100%; margin-top:16px; border-collapse:collapse;">
+      <thead>
+        <tr style="background:#f8fafc;">
+          <th style="text-align:left; padding:8px;">Description</th>
+          <th style="text-align:right; padding:8px;">Amount</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td style="padding:8px;">Premium Membership (1 month)</td><td style="padding:8px; text-align:right;">₱1,500.00</td></tr>
+        <tr><td style="padding:8px;">Discount</td><td style="padding:8px; text-align:right;">-₱0.00</td></tr>
+        <tr><td style="padding:8px; font-weight:800;">Total</td><td style="padding:8px; text-align:right; font-weight:800;">₱1,500.00</td></tr>
+      </tbody>
+    </table>
+
+    <div style="margin-top:18px;">
+      <p class="small">Thank you for your payment. Keep this receipt for your records. For refunds or questions, contact finance@fitnessgym.local</p>
+    </div>
+
+    <div style="margin-top:18px; display:flex; gap:8px;">
+      <a href="index.html" class="btn">Dashboard</a>
+      <a href="members.html" class="btn secondary">Back to Members</a>
+      <a href="#" class="btn secondary" onclick="window.print(); return false;">Print</a>
+    </div>
+  </div>
+
+</body>
+</html>
